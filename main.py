@@ -1,0 +1,1 @@
+import re;print(sum(map(int,re.findall(r'took= *(\d+) *ms',open(0).read()))))
