@@ -1,1 +1,1 @@
-import re;print(sum(map(int,re.findall(r'took= *(\d+) *ms',open(0).read()))))
+import re,os;f,=os.listdir('/input');print(sum(map(int,re.findall(r'took=(\d+)ms',open('/input/'+f).read()))),file=open('/output/'+f[:-2]+'out','w'))
